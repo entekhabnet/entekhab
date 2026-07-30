@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>کافی نت انتخاب | خدمات اینترنتی و کامپیوتری</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<meta name="description" content="کافی نت انتخاب - ارائه خدمات سریع اینترنتی، نرم افزاری و کامپیوتری">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
+
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+ --orange:#ff6a00;--orange2:#ff9d00;--dark:#21150d;
+ --card:rgba(255,255,255,.94);--muted:#6b625c;
+}
+body{
+ font-family:'Vazirmatn',Tahoma,sans-serif;
+ min-height:100vh;color:var(--dark);
+ background:
+ radial-gradient(circle at 15% 10%,rgba(255,255,255,.18) 0 2px,transparent 3px) 0 0/24px 24px,
+ linear-gradient(135deg,#ff4d00 0%,#ff7900 42%,#ffb000 100%);
+ overflow-x:hidden;
+}
+body:before,body:after{
+ content:"";position:fixed;border:1px solid rgba(255,255,255,.16);
+ border-radius:50%;pointer-events:none;z-index:0;
+}
+body:before{width:650px;height:650px;top:-330px;right:-260px}
+body:after{width:700px;height:700px;bottom:-420px;left:-330px}
+
+.container{width:min(100%,680px);margin:auto;padding:28px 16px 35px;position:relative;z-index:1}
+.hero{text-align:center;color:#fff}
+.logo-wrap{
+ width:190px;height:190px;margin:0 auto 15px;padding:7px;border-radius:50%;
+ background:linear-gradient(135deg,#fff,#ffd36a,#fff);
+ box-shadow:0 12px 40px rgba(76,28,0,.35);
+}
+.logo-wrap img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block}
+h1{font-size:clamp(27px,7vw,42px);font-weight:900;text-shadow:0 3px 12px rgba(75,25,0,.25)}
+.subtitle{font-size:15px;margin-top:5px;font-weight:500;opacity:.95}
+
+.contact{
+ margin:22px 0 14px;padding:15px;border:1px solid rgba(255,255,255,.7);
+ border-radius:25px;background:rgba(255,255,255,.14);backdrop-filter:blur(10px);
+ color:#fff;box-shadow:0 10px 35px rgba(78,24,0,.18)
+}
+.contact-title{font-size:18px;font-weight:800;margin-bottom:9px}
+.phones{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.phone{
+ color:#fff;text-decoration:none;font-size:14px;font-weight:700;
+ padding:9px 13px;border-radius:14px;background:rgba(0,0,0,.16);
+ transition:.25s
+}
+.phone:hover{transform:translateY(-2px);background:rgba(0,0,0,.24)}
+
+.links{display:grid;gap:11px;margin-top:14px}
+.link{
+ display:flex;align-items:center;gap:13px;min-height:68px;padding:10px 14px;
+ background:var(--card);border-radius:22px;text-decoration:none;color:var(--dark);
+ box-shadow:0 8px 22px rgba(90,35,0,.16);border:1px solid rgba(255,255,255,.7);
+ transition:transform .22s,box-shadow .22s
+}
+.link:hover{transform:translateY(-3px);box-shadow:0 13px 28px rgba(90,35,0,.23)}
+.icon{
+ width:47px;height:47px;flex:0 0 47px;border-radius:15px;
+ display:grid;place-items:center;color:#fff;font-size:22px;font-weight:900;
+ background:linear-gradient(135deg,var(--orange),var(--orange2));
+}
+.info{flex:1;text-align:center}
+.info strong{display:block;color:var(--orange);font-size:17px}
+.info span{display:block;color:var(--muted);font-size:12px;margin-top:2px}
+.arrow{font-size:25px;color:var(--orange);font-weight:900}
+
+.map{
+ margin-top:14px;padding:18px;border-radius:25px;text-decoration:none;color:#fff;
+ display:flex;align-items:center;gap:15px;
+ background:linear-gradient(135deg,rgba(90,28,0,.55),rgba(123,44,0,.28));
+ border:1px solid rgba(255,255,255,.35);box-shadow:0 10px 30px rgba(70,20,0,.2);
+ transition:.25s
+}
+.map:hover{transform:translateY(-3px)}
+.map-icon{font-size:36px}.map strong{display:block;font-size:17px}.map span{font-size:12px;opacity:.9}
+
+.section-title{color:#fff;text-align:center;font-size:21px;font-weight:800;margin:25px 0 12px}
+.services{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.service{
+ background:var(--card);border-radius:18px;padding:16px 10px;text-align:center;
+ box-shadow:0 7px 18px rgba(90,35,0,.14);font-size:13px;font-weight:700
+}
+.service b{display:block;font-size:25px;margin-bottom:6px}
+
+footer{text-align:center;color:#fff;font-size:12px;margin-top:26px;padding:18px 0 5px;border-top:1px solid rgba(255,255,255,.25)}
+footer strong{display:block;font-size:14px;margin-bottom:4px}
+
+@media(max-width:430px){
+ .container{padding:20px 12px 25px}
+ .logo-wrap{width:155px;height:155px}
+ .phone{font-size:12px}
+ .link{min-height:64px}
+}
+.share-btn{display:flex;justify-content:center;align-items:center;gap:10px;margin-top:18px;padding:15px;background:#fff;color:#ff6a00;font-weight:700;border-radius:20px;cursor:pointer;text-decoration:none;transition:.3s;box-shadow:0 10px 20px rgba(0,0,0,.15)}.share-btn:hover{transform:translateY(-3px)}@keyframes fadeUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}.link{animation:fadeUp .6s ease both}.link:nth-child(1){animation-delay:.1s}.link:nth-child(2){animation-delay:.2s}.link:nth-child(3){animation-delay:.3s}.link:nth-child(4){animation-delay:.4s}.link:nth-child(5){animation-delay:.5s}.link:nth-child(6){animation-delay:.6s}.link:nth-child(7){animation-delay:.7s}@keyframes floatLogo{0%{transform:translateY(0)}50%{transform:translateY(-10px)}100%{transform:translateY(0)}}.logo-wrap{animation:floatLogo 4s ease-in-out infinite}@keyframes zoomIn{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:scale(1)}}h1{animation:zoomIn .8s ease}.service{transition:.3s}.service:hover{transform:translateY(-6px) scale(1.04)}</style>
+</head>
+<body>
+<main class="container">
+
+<section class="hero">
+ <div class="logo-wrap">
+  <img src="logo.jpg" alt="لوگوی کافی نت انتخاب">
+ </div>
+ <h1>کافی نت انتخاب</h1>
+ <p class="subtitle">ارائه خدمات اینترنتی، نرم افزاری و کامپیوتری</p>
+</section>
+
+<section class="contact">
+ <div class="contact-title">📞 تماس با ما</div>
+ <div class="phones">
+  <a class="phone" href="tel:09368985889">📱 09368985889</a>
+  <a class="phone" href="tel:01144255577">☎️ 01144255577</a>
+ </div>
+</section>
+
+<section class="links">
+
+<a class="link" href="tel:09368985889">
+ <div class="icon"><i class="fa-solid fa-phone"></i></div><div class="info"><strong>تماس مستقیم</strong><span>برای تماس کلیک کنید</span></div><div class="arrow">‹</div>
+</a>
+
+<a class="link" href="https://wa.me/989368985889" target="_blank" rel="noopener">
+ <div class="icon"><i class="fa-brands fa-whatsapp"></i></div><div class="info"><strong>واتساپ</strong><span>چت در واتساپ</span></div><div class="arrow">‹</div>
+</a>
+
+<a class="link" href="https://t.me/online_entekhab" target="_blank" rel="noopener">
+ <div class="icon"><i class="fa-brands fa-telegram"></i></div><div class="info"><strong>تلگرام</strong><span>پیام در تلگرام</span></div><div class="arrow">‹</div>
+</a>
+
+<a class="link" href="https://instagram.com/entekhab_online" target="_blank" rel="noopener">
+ <div class="icon"><i class="fa-brands fa-instagram"></i></div><div class="info"><strong>اینستاگرام</strong><span>@entekhab_online</span></div><div class="arrow">‹</div>
+</a>
+
+<a class="link" href="https://ble.ir/entekhabonline" target="_blank" rel="noopener">
+ <div class="icon"><i class="fa-solid fa-comment-dots"></i></div><div class="info"><strong>بله</strong><span>پیام در بله</span></div><div class="arrow">‹</div>
+</a>
+
+<a class="link" href="https://eitaa.com/entekhabonline" target="_blank" rel="noopener">
+ <div class="icon"><i class="fa-solid fa-paper-plane"></i></div><div class="info"><strong>ایتا</strong><span>پیام در ایتا</span></div><div class="arrow">‹</div>
+</a>
+
+<a class="link" href="https://rubika.ir/entekhabonline" target="_blank" rel="noopener">
+ <div class="icon"><i class="fa-solid fa-mobile-screen-button"></i></div><div class="info"><strong>روبیکا</strong><span>پیام در روبیکا</span></div><div class="arrow">‹</div>
+</a>
+
+</section>
+
+<!-- آدرس زیر را با لینک دقیق لوکیشن کافی نت جایگزین کنید -->
+<a class="map" href="https://www.google.com/maps/search/?api=1&query=کافی+نت+انتخاب+آمل" target="_blank" rel="noopener">
+ <div class="map-icon">📍</div>
+ <div><strong>مسیریابی تا کافی نت انتخاب</strong><span>مشاهده روی نقشه و دریافت مسیر</span></div>
+</a>
+
+<h2 class="section-title">خدمات ما</h2>
+<section class="services">
+ <div class="service"><b>🖨️</b>پرینت و کپی</div>
+ <div class="service"><b>📝</b>ثبت نام آزمون‌ها</div>
+ <div class="service"><b>🧾</b>خدمات مالیاتی</div>
+ <div class="service"><b>⚖️</b>دریافت ابلاغ قضایی</div>
+ <div class="service"><b>🏠</b>اظهارنامه مستغلات</div>
+ <div class="service"><b>🏢</b>ثبت املاک و اسکان</div>
+ <div class="service"><b>💻</b>خدمات کامپیوتری</div>
+ <div class="service"><b>➕</b>و سایر خدمات...</div>
+</section>
+
+<footer>
+ <strong>با انتخاب ما، انتخابی هوشمندانه داشته باشید ❤️</strong>
+ © کافی نت انتخاب - تمامی حقوق محفوظ است
+</footer>
+
+<a class="share-btn" onclick="shareSite()"><i class="fa-solid fa-share-nodes"></i> اشتراک گذاری سایت</a>
+</main>
+<script>function shareSite(){if(navigator.share){navigator.share({title:"کافی نت انتخاب",text:"خدمات اینترنتی و کامپیوتری",url:window.location.href});}else{navigator.clipboard.writeText(window.location.href);alert("لینک سایت کپی شد.");}}</script></body>
+</html>
